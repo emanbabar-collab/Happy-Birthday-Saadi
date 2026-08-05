@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forever & Always | Romantic Tribute</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CANVASES FOR FLOATING HEARTS ANIMATION -->
+    <canvas id="hearts-canvas"></canvas>
+
+    <!-- NAVIGATION -->
+    <header>
+        <a href="#" class="logo">
+            <i class="fa-solid fa-heart"></i> Forever Love
+        </a>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#gallery">Moments</a></li>
+            <li><a href="#reasons">Why You</a></li>
+            <li><a href="#letter">Love Note</a></li>
+            <li><a href="#calculator">Love Meter</a></li>
+        </ul>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero-badge">
+            <i class="fa-solid fa-sparkles"></i> Dedicated To The One Who Steals My Heart
+        </div>
+        <h1>You Are My <span>Favorite Place</span> To Go</h1>
+        <p>Every single photo holds a thousand memories, and every memory with you feels like magic. Here is a special place crafted with pure love, admiration, and passion.</p>
+        <a href="#gallery" class="btn-romantic">
+            <i class="fa-solid fa-images"></i> Explore Memories
+        </a>
+    </section>
+
+    <!-- PHOTO GALLERY SECTION -->
+    <section id="gallery">
+        <div class="section-header">
+            <h2>Captivating Moments</h2>
+            <p>Every picture tells a beautiful story of elegance, warmth, and grace.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <!-- Image Card 1 -->
+            <div class="gallery-card" onclick="openLightbox('1000032373.jpg', 'Elegance & Style', 'Standing tall with effortlessly dashing charm.')">
+                <div class="heart-icon"><i class="fa-solid fa-heart"></i></div>
+                <div class="img-container">
+                    <img src="WhatsApp Image 2026-08-05 at 11.20.47 AM.jpeg" alt="Elegance & Charm">
+                </div>
+                <div class="gallery-info">
+                    <h3>Pure Elegance</h3>
+                    <p>Dashing in black • Timeless Style</p>
+                </div>
+            </div>
+
+            <!-- Image Card 2 -->
+            <div class="gallery-card" onclick="openLightbox('1000032372.jpg', 'Warm & Cheerful', 'That playful, bright vibe that instantly lights up the room.')">
+                <div class="heart-icon"><i class="fa-solid fa-heart"></i></div>
+                <div class="img-container">
+                    <img src="WhatsApp Image 2026-08-05 at 11.20.46 AM.jpeg" alt="Warm & Cheerful">
+                </div>
+                <div class="gallery-info">
+                    <h3>Charming Smile</h3>
+                    <p>Yellow vibes • Heartwarming presence</p>
+                </div>
+            </div>
+
+            <!-- Image Card 3 -->
+            <div class="gallery-card" onclick="openLightbox('1000032371.jpg', 'Golden Hour Glow', 'Casual, warm, and handsome in every single light.')">
+                <div class="heart-icon"><i class="fa-solid fa-heart"></i></div>
+                <div class="img-container">
+                    <img src="tasveer.jpeg" alt="Golden Hour Glow">
+                </div>
+                <div class="gallery-info">
+                    <h3>Soft Sunset Glow</h3>
+                    <p>Warmth & Comfort • Simply Handsome</p>
+                </div>
+            </div>
+
+            <!-- Image Card 4 -->
+            <div class="gallery-card" onclick="openLightbox('1000032370.jpg', 'Traditional Grace', 'Traditional grace mixed with natural majesty.')">
+                <div class="heart-icon"><i class="fa-solid fa-heart"></i></div>
+                <div class="img-container">
+                    <img src="picture.jpeg" alt="Traditional Grace">
+                </div>
+                <div class="gallery-info">
+                    <h3>Royal Grace</h3>
+                    <p>Classy Traditional • Unmatched Elegance</p>
+                </div>
+            </div>
+
+            <!-- Image Card 5 -->
+            <div class="gallery-card" onclick="openLightbox('1000032369.jpg', 'Aesthetic Vibe', 'Cool demeanor with an unmistakable charismatic aura.')">
+                <div class="heart-icon"><i class="fa-solid fa-heart"></i></div>
+                <div class="img-container">
+                    <img src="image.jpeg" alt="Aesthetic Vibe">
+                </div>
+                <div class="gallery-info">
+                    <h3>Aesthetic Charm</h3>
+                    <p>Effortlessly Cool • Iconic Look</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REASONS WHY SECTION -->
+    <section id="reasons">
+        <div class="section-header">
+            <h2>Why You Are So Special</h2>
+            <p>Just a few out of a million reasons why you hold a permanent key to my heart.</p>
+        </div>
+
+        <div class="reasons-container">
+            <div class="reason-card">
+                <div class="reason-icon"><i class="fa-solid fa-face-smile-beam"></i></div>
+                <h3>Your Infectious Smile</h3>
+                <p>One glance at your smile turns the cloudiest days into bright sunshine. It brings peace to everything around.</p>
+            </div>
+
+            <div class="reason-card">
+                <div class="reason-icon"><i class="fa-solid fa-gem"></i></div>
+                <h3>Unmatched Elegance</h3>
+                <p>Whether dressed casually or in classic attire, you carry yourself with a natural grace that commands total attention.</p>
+            </div>
+
+            <div class="reason-card">
+                <div class="reason-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Kind Heart & Strength</h3>
+                <p>Behind that charming exterior lies a deeply caring soul that makes everyone feel loved, respected, and safe.</p>
+            </div>
+
+            <div class="reason-card">
+                <div class="reason-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <h3>Magical Aura</h3>
+                <p>There is something captivating about your presence that makes every moment shared unforgettable.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECRET LOVE LETTER SECTION -->
+    <section id="letter" class="letter-section">
+        <div class="envelope-wrapper">
+            <div id="envelope-closed">
+                <div style="font-size: 4rem; color: var(--primary-pink); margin-bottom: 20px;">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                </div>
+                <h3 style="font-family: 'Dancing Script', cursive; font-size: 2.5rem; color: var(--rose-gold); margin-bottom: 15px;">
+                    A Secret Love Note For You
+                </h3>
+                <p style="color: #d1bdcf; margin-bottom: 25px;">Click below to open a heartfelt message sealed with affection.</p>
+                <button class="btn-romantic" onclick="openLetter()">
+                    <i class="fa-solid fa-lock-open"></i> Open Love Letter
+                </button>
+            </div>
+
+            <div id="envelope-opened" class="letter-content">
+                <h3>My Dearest Love,</h3>
+                <p>From the moment you entered into my world, everything took on brighter colors, sweeter melodies, and deeper meaning.</p>
+                <p>Looking at your pictures reminds me of how truly blessed I am to know someone so handsome, kind, and genuinely wonderful. Every expression of yours captures a piece of my heart all over again.</p>
+                <p>Thank you for existing, for being your authentic self, and for bringing endless joy into life. No matter where time takes us, you will always be my sweetest thought and my happiest reality.</p>
+                <div class="letter-signature">Forever Yours ❤️</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOVE METER / CALCULATOR -->
+    <section id="calculator">
+        <div class="section-header">
+            <h2>Love Percentage Check</h2>
+            <p>Enter your name below to calculate the infinite love score!</p>
+        </div>
+
+        <div class="interactive-box">
+            <div class="love-calculator">
+                <input type="text" id="partner-name" placeholder="Enter Your Name Here...">
+                <br>
+                <button class="btn-romantic" onclick="calculateLove()">
+                    <i class="fa-solid fa-calculator"></i> Calculate Love %
+                </button>
+                <div id="love-result" class="result-display"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal" onclick="closeLightbox()">&times;</span>
+        <div class="modal-content">
+            <img id="modalImg" src="" alt="Zoomed view">
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Designed with endless love <i class="fa-solid fa-heart"></i> & Passion | Made for You</p>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
